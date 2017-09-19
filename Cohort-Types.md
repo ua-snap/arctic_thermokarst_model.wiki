@@ -1,0 +1,1 @@
+Documentation for cohort types and their acronyms in the Arctic Thermokarst Model.
