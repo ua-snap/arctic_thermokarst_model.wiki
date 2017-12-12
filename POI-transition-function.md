@@ -37,7 +37,7 @@ All control file parameters are single file for the cohort. This file is then re
 
 #### general 
 * Transition_check_type: indicates type of transition to use. For POI transition function set as POI
-* POI_Function: function to use when calculating POI ([[Hill]], [[Sigmoid]], [[Sigmoid2]], or [[Linear]])
+* POI_Function: function to use when calculating POI ([[Hill|https://github.com/gina-alaska/arctic_thermokarst_model/wiki/Functions#the-hill-function]], [[Sigmoid|https://github.com/gina-alaska/arctic_thermokarst_model/wiki/Functions#the-sigmoid-function]], [[Sigmoid2|https://github.com/gina-alaska/arctic_thermokarst_model/wiki/Functions#the-sigmoid2-function]], or [[Linear|https://github.com/gina-alaska/arctic_thermokarst_model/wiki/Functions#the-linear-function]])
 * transitions_to: cohort to transition to.
 * Figures: save a figure for each year
 * Movie: save a movie of the model period for the cohort 
@@ -56,6 +56,5 @@ All control file parameters are single file for the cohort. This file is then re
 * max_terrain_transition: Maximum rate of transition out of cohort.
 * porosity: Porosity of soil for cohort.
 * ice_slope_poor,ice_slope_pore, ice_slope_wedge, ice_slope_massive: Ice slope coefficients, for each type of ice. 
-
 
 
