@@ -1,4 +1,4 @@
-For version greater than 0.4.0
+For versions greater than 0.4.0
 
 # Add a Function
 
