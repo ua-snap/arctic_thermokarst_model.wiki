@@ -43,18 +43,12 @@ All control file parameters are single file for the cohort. This file is then re
 * Movie: save a movie of the model period for the cohort 
 
 #### function parameters
-* A1_above, A2_above, x0_above, dx_above:  The Sigmoid Function parameters when cohort is above drainage threshold. 
-* A1_below, A2_below, x0_below, dx_below:  The Sigmoid Function parameters when cohort is below drainage threshold.
-* K_above, C_above, A_above, B_above: The Sigmoid 2 Function parameters when cohort is above drainage threshold.
-* K_below, C_below, A_below, B_below: The Sigmoid 2 Function parameters when cohort is below drainage threshold.
-* a_above, b_above: The Linear Function parameters when cohort is above drainage threshold.
-* a_below, b_below: The Linear Function parameters when cohort is below drainage threshold.
-* HillB_above, HillN_above: The Hill Function parameters when cohort is above drainage threshold.
-* HillB_below, HillN_below: The Hill Function parameters when cohort is below drainage threshold.	
+* parameters: function parameters (see [[functions|https://github.com/gina-alaska/arctic_thermokarst_model/wiki/Functions]] for valid parameters to add to above/below sections)
+  * above: parameters above the drainage threshold for any function you wish to use
+  * below: parameters below the drainage threshold for any function you wish to use
 
 #### other constants 
 * max_terrain_transition: Maximum rate of transition out of cohort.
 * porosity: Porosity of soil for cohort.
 * ice_slope_poor,ice_slope_pore, ice_slope_wedge, ice_slope_massive: Ice slope coefficients, for each type of ice. 
-
 
